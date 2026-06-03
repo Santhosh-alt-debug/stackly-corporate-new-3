@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Stackly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="logo_clean.svg" />
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-logo" data-logo-click href="index.html">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg1)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg1)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg1)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg1)">STACKLY</text>
+</svg>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="login.html" class="btn-nav-login">Login</a>
+    <a href="signup.html" class="btn-nav-signup">Sign Up</a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="javascript:history.back()" class="mobile-back-btn">&#8592; Back</a>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-menu-cta">
+    <a href="login.html" class="btn-nav-login" style="flex:1;text-align:center">Login</a>
+    <a href="signup.html" class="btn-nav-signup" style="flex:1;text-align:center">Sign Up</a>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span>About</span>
+  </div>
+  <h1 class="page-hero-title">About <span>Stackly</span></h1>
+  <p class="page-hero-sub">We are a passionate team of innovators building digital solutions that simplify and elevate the way the world works online.</p>
+</section>
+
+<!-- Mission / Vision -->
+<section class="section-pad">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img fade-up">
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80&fm=webp"
+          alt="Stackly Team" loading="lazy"
+        />
+      </div>
+      <div class="fade-up fade-up-d1">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">We Simplify <span>Digital Complexity</span></h2>
+        <div class="divider"></div>
+        <p style="font-family:var(--font-text);font-size:0.95rem;color:var(--text-secondary);line-height:1.8;margin-bottom:20px">
+          At Stackly, we believe in building innovative solutions that simplify your digital world. Founded with a clear vision — that technology should empower, not overwhelm — we have grown into a full-service digital agency trusted by businesses across India and beyond.
+        </p>
+        <p style="font-family:var(--font-text);font-size:0.95rem;color:var(--text-secondary);line-height:1.8;margin-bottom:28px">
+          We are a team of creative designers, developers, and strategists who are passionate about crafting digital experiences. With years of experience under our belt, we bring a combination of technical expertise and creativity to every project we undertake.
+        </p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <div style="text-align:center;padding:20px;background:var(--navy-card);border:1px solid var(--border);border-radius:var(--radius)">
+            <div style="font-family:var(--font-display);font-size:2rem;font-weight:900;color:var(--cyan)" data-count="150" data-suffix="+">0</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-top:4px">Projects Delivered</div>
+          </div>
+          <div style="text-align:center;padding:20px;background:var(--navy-card);border:1px solid var(--border);border-radius:var(--radius)">
+            <div style="font-family:var(--font-display);font-size:2rem;font-weight:900;color:var(--cyan)" data-count="8" data-suffix="+">0</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-top:4px">Years of Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="section-pad" style="background:var(--navy-mid)">
+  <div class="container">
+    <div class="center fade-up">
+      <span class="section-label">What Drives Us</span>
+      <h2 class="section-title">Our Core <span>Values</span></h2>
+      <div class="divider" style="margin:20px auto 14px"></div>
+      <p class="section-sub" style="margin:0 auto 60px">These principles guide everything we do — from how we collaborate to how we build.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+      <div class="card fade-up">
+        <div style="font-size:2rem;margin-bottom:14px">🚀</div>
+        <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Innovation</div>
+        <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65">We relentlessly pursue new ideas and technologies, ensuring every solution is ahead of the curve and future-proof.</p>
+      </div>
+      <div class="card fade-up fade-up-d1">
+        <div style="font-size:2rem;margin-bottom:14px">🤝</div>
+        <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Integrity</div>
+        <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65">Honest communication and transparent processes form the foundation of every client relationship we build.</p>
+      </div>
+      <div class="card fade-up fade-up-d2">
+        <div style="font-size:2rem;margin-bottom:14px">🎯</div>
+        <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Excellence</div>
+        <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65">We hold ourselves to the highest standards in craft, delivery, and client outcomes — every single time.</p>
+      </div>
+      <div class="card fade-up fade-up-d1">
+        <div style="font-size:2rem;margin-bottom:14px">⚡</div>
+        <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Agility</div>
+        <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65">Our agile approach enables rapid iteration, quick pivots, and timely delivery without sacrificing quality.</p>
+      </div>
+      <div class="card fade-up fade-up-d2">
+        <div style="font-size:2rem;margin-bottom:14px">🌍</div>
+        <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Impact</div>
+        <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65">We measure success not just in deliverables, but in the real business impact we create for our clients.</p>
+      </div>
+      <div class="card fade-up fade-up-d3">
+        <div style="font-size:2rem;margin-bottom:14px">🧠</div>
+        <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--cyan);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px">Collaboration</div>
+        <p style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65">We work as an extension of your team — deeply collaborative, always aligned with your vision and goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section-pad">
+  <div class="container">
+    <div class="card center fade-up" style="background:linear-gradient(135deg,var(--navy-card),var(--navy-light));border-color:var(--border-hover);padding:60px 40px">
+      <span class="section-label" style="display:block;margin-bottom:12px">Join Our Journey</span>
+      <h2 class="section-title mb-0">Ready to Work <span>Together?</span></h2>
+      <p class="section-sub" style="margin:16px auto 32px">Let's collaborate to build something remarkable. Start with a conversation.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn-primary">Contact Us ›</a>
+        <a href="services.html" class="btn-secondary">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo" data-logo-click>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg2)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg2)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg2)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg2)">STACKLY</text>
+</svg>
+        </div>
+        <p class="footer-tagline">Building innovative solutions that simplify your digital world.</p>
+        <div class="footer-address">
+          <span class="footer-address-icon">📍</span>
+          <span>Chinna Thirupathi, Salem, Tamil Nadu, India</span>
+        </div>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-btn">f</a>
+          <a href="404.html" class="footer-social-btn">𝕏</a>
+          <a href="404.html" class="footer-social-btn">in</a>
+          <a href="404.html" class="footer-social-btn">▣</a>
+          <a href="404.html" class="footer-social-btn">▶</a>
+          <a href="404.html" class="footer-social-btn">⌥</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI / UX Design</a></li>
+          <li><a href="services.html">Digital Strategy</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="team.html">Careers</a></li>
+          <li><a href="404.html">Blog</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <div class="footer-col-title">Stay Updated</div>
+        <p>Subscribe for the latest insights and updates.</p>
+        <form class="newsletter-form" novalidate>
+          <div class="newsletter-row">
+            <input type="email" class="newsletter-input" placeholder="Your email" />
+            <button type="submit" class="btn-newsletter">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 <span>Stackly</span>. All rights reserved. Salem, Tamil Nadu.</p>
+      <div class="footer-legal">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="popup-overlay" id="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">⚠️</div>
+    <div class="popup-title">Notice</div>
+    <p class="popup-desc">This is a notice message.</p>
+    <button class="popup-close" onclick="closePopup()">Got It</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

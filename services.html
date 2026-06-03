@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Stackly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="logo_clean.svg" />
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-logo" data-logo-click href="index.html">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg1)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg1)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg1)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg1)">STACKLY</text>
+</svg>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="login.html" class="btn-nav-login">Login</a>
+    <a href="signup.html" class="btn-nav-signup">Sign Up</a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="javascript:history.back()" class="mobile-back-btn">&#8592; Back</a>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-menu-cta">
+    <a href="login.html" class="btn-nav-login" style="flex:1;text-align:center">Login</a>
+    <a href="signup.html" class="btn-nav-signup" style="flex:1;text-align:center">Sign Up</a>
+  </div>
+</div>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span>Services</span>
+  </div>
+  <h1 class="page-hero-title">Our <span>Services</span></h1>
+  <p class="page-hero-sub">Comprehensive digital solutions engineered to transform your business and accelerate growth in the modern landscape.</p>
+</section>
+
+<!-- Services List -->
+<section class="section-pad">
+  <div class="container">
+    <div class="services-grid">
+
+      <div class="service-card fade-up">
+        <img class="service-img"
+          src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=75&fm=webp"
+          alt="Web Development" loading="lazy" />
+        <div class="service-body">
+          <div class="service-icon">💻</div>
+          <div class="service-title">Web Development</div>
+          <p class="service-desc">We build high-performance, scalable websites and web applications using modern frameworks including React, Vue.js, and Node.js. Every project is crafted with clean architecture, optimal performance, and maintainability at its core.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-d1">
+        <img class="service-img"
+          src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=75&fm=webp"
+          alt="UI/UX Design" loading="lazy" />
+        <div class="service-body">
+          <div class="service-icon">🎨</div>
+          <div class="service-title">UI / UX Design</div>
+          <p class="service-desc">User-centered design philosophy drives every pixel we craft. From wireframes to high-fidelity prototypes, we create interfaces that are intuitive, beautiful, and convert visitors into loyal users.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-d2">
+        <img class="service-img"
+          src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=75&fm=webp"
+          alt="Digital Strategy" loading="lazy" />
+        <div class="service-body">
+          <div class="service-icon">📊</div>
+          <div class="service-title">Digital Strategy</div>
+          <p class="service-desc">Data-driven strategic planning aligned with your business objectives. We help you navigate the digital landscape, identify growth opportunities, and build a roadmap that delivers measurable, lasting results.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up">
+        <img class="service-img"
+          src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=75&fm=webp"
+          alt="Mobile App Development" loading="lazy" />
+        <div class="service-body">
+          <div class="service-icon">📱</div>
+          <div class="service-title">Mobile App Development</div>
+          <p class="service-desc">Native and cross-platform mobile applications for iOS and Android. Built with React Native and Flutter, our apps deliver exceptional performance and seamless user experiences across all devices.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-d1">
+        <img class="service-img"
+          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=75&fm=webp"
+          alt="Cloud Solutions" loading="lazy" />
+        <div class="service-body">
+          <div class="service-icon">☁️</div>
+          <div class="service-title">Cloud Solutions</div>
+          <p class="service-desc">End-to-end cloud infrastructure design, migration, and management on AWS, Google Cloud, and Azure. We ensure your systems are scalable, secure, and cost-optimised for enterprise demands.</p>
+        </div>
+      </div>
+
+      <div class="service-card fade-up fade-up-d2">
+        <img class="service-img"
+          src="https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=600&q=75&fm=webp"
+          alt="SEO and Digital Marketing" loading="lazy" />
+        <div class="service-body">
+          <div class="service-icon">📈</div>
+          <div class="service-title">SEO &amp; Digital Marketing</div>
+          <p class="service-desc">Strategic SEO, content marketing, and performance-driven digital campaigns that increase your visibility, drive qualified traffic, and grow your revenue across all digital channels.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="card center fade-up mt-3" style="background:linear-gradient(135deg,var(--navy-card),var(--navy-light));border-color:var(--border-hover);padding:56px 40px">
+      <span class="section-label" style="display:block;margin-bottom:12px">Ready to Start?</span>
+      <h2 class="section-title mb-0">Let's Build Something <span>Extraordinary</span></h2>
+      <p class="section-sub" style="margin:16px auto 32px">Have a project in mind? Our team is ready to bring your vision to life with precision and creativity.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn-primary">Start a Project ›</a>
+        <a href="portfolio.html" class="btn-secondary">View Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo" data-logo-click>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg2)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg2)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg2)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg2)">STACKLY</text>
+</svg>
+        </div>
+        <p class="footer-tagline">Building innovative solutions that simplify your digital world.</p>
+        <div class="footer-address">
+          <span class="footer-address-icon">📍</span>
+          <span>Chinna Thirupathi, Salem, Tamil Nadu, India</span>
+        </div>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-btn" title="Facebook">f</a>
+          <a href="404.html" class="footer-social-btn" title="Twitter">𝕏</a>
+          <a href="404.html" class="footer-social-btn" title="LinkedIn">in</a>
+          <a href="404.html" class="footer-social-btn" title="Instagram">▣</a>
+          <a href="404.html" class="footer-social-btn" title="YouTube">▶</a>
+          <a href="404.html" class="footer-social-btn" title="GitHub">⌥</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI / UX Design</a></li>
+          <li><a href="services.html">Digital Strategy</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+          <li><a href="services.html">SEO &amp; Marketing</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="team.html">Careers</a></li>
+          <li><a href="404.html">Blog</a></li>
+          <li><a href="404.html">Press</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <div class="footer-col-title">Stay Updated</div>
+        <p>Subscribe for the latest insights and updates.</p>
+        <form class="newsletter-form" novalidate>
+          <div class="newsletter-row">
+            <input type="email" class="newsletter-input" placeholder="Your email" />
+            <button type="submit" class="btn-newsletter">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 <span>Stackly</span>. All rights reserved. Salem, Tamil Nadu.</p>
+      <div class="footer-legal">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="popup-overlay" id="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">⚠️</div>
+    <div class="popup-title">Notice</div>
+    <p class="popup-desc">This is a notice message.</p>
+    <button class="popup-close" onclick="closePopup()">Got It</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Stackly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="logo_clean.svg" />
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-logo" data-logo-click href="index.html">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg1)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg1)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg1)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg1)">STACKLY</text>
+</svg>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="login.html" class="btn-nav-login">Login</a>
+    <a href="signup.html" class="btn-nav-signup">Sign Up</a>
+  </div>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="javascript:history.back()" class="mobile-back-btn">&#8592; Back</a>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-menu-cta">
+    <a href="login.html" class="btn-nav-login" style="flex:1;text-align:center">Login</a>
+    <a href="signup.html" class="btn-nav-signup" style="flex:1;text-align:center">Sign Up</a>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span>Portfolio</span>
+  </div>
+  <h1 class="page-hero-title">Our <span>Portfolio</span></h1>
+  <p class="page-hero-sub">A curated showcase of digital work that reflects our passion, capability, and commitment to excellence.</p>
+</section>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="portfolio-grid">
+
+      <div class="portfolio-card fade-up">
+        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=700&q=75&fm=webp" alt="MedCore Patient Portal" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Healthcare · 2024</span>
+          <div class="portfolio-name">MedCore Patient Portal</div>
+        </div>
+      </div>
+
+      <div class="portfolio-card fade-up fade-up-d1">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=75&fm=webp" alt="NexaBank Analytics" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">FinTech · 2024</span>
+          <div class="portfolio-name">NexaBank Analytics Suite</div>
+        </div>
+      </div>
+
+      <div class="portfolio-card fade-up">
+        <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=700&q=75&fm=webp" alt="LuxCart" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">E-Commerce · 2023</span>
+          <div class="portfolio-name">LuxCart Shopping Experience</div>
+        </div>
+      </div>
+
+      <div class="portfolio-card fade-up fade-up-d1">
+        <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=700&q=75&fm=webp" alt="Vertex Global" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Corporate · 2023</span>
+          <div class="portfolio-name">Vertex Global Solutions</div>
+        </div>
+      </div>
+
+      <div class="portfolio-card fade-up">
+        <img src="https://images.unsplash.com/photo-1546074177-31bfa593f731?w=700&q=75&fm=webp" alt="StreamVibe OTT" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Media &amp; OTT · 2023</span>
+          <div class="portfolio-name">StreamVibe Entertainment Platform</div>
+        </div>
+      </div>
+
+      <div class="portfolio-card fade-up fade-up-d1">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=700&q=75&fm=webp" alt="EduPath" loading="lazy" />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">EdTech · 2022</span>
+          <div class="portfolio-name">EduPath Learning Management</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="card center fade-up mt-3" style="border-color:var(--border-hover);padding:50px 40px">
+      <span class="section-label" style="display:block;margin-bottom:12px">Start Your Project</span>
+      <h2 class="section-title mb-0">Have a Project in <span>Mind?</span></h2>
+      <p class="section-sub" style="margin:16px auto 32px">We would love to add your success story to our portfolio.</p>
+      <a href="contact.html" class="btn-primary">Let's Talk ›</a>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo" data-logo-click>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg2)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg2)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg2)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg2)">STACKLY</text>
+</svg>
+        </div>
+        <p class="footer-tagline">Building innovative solutions that simplify your digital world.</p>
+        <div class="footer-address">
+          <span class="footer-address-icon">📍</span>
+          <span>Chinna Thirupathi, Salem, Tamil Nadu, India</span>
+        </div>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-btn">f</a>
+          <a href="404.html" class="footer-social-btn">𝕏</a>
+          <a href="404.html" class="footer-social-btn">in</a>
+          <a href="404.html" class="footer-social-btn">▣</a>
+          <a href="404.html" class="footer-social-btn">▶</a>
+          <a href="404.html" class="footer-social-btn">⌥</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI / UX Design</a></li>
+          <li><a href="services.html">Digital Strategy</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="team.html">Careers</a></li>
+          <li><a href="404.html">Blog</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <div class="footer-col-title">Stay Updated</div>
+        <p>Subscribe for the latest insights and updates.</p>
+        <form class="newsletter-form" novalidate>
+          <div class="newsletter-row">
+            <input type="email" class="newsletter-input" placeholder="Your email" />
+            <button type="submit" class="btn-newsletter">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 <span>Stackly</span>. All rights reserved. Salem, Tamil Nadu.</p>
+      <div class="footer-legal">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="popup-overlay" id="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">⚠️</div>
+    <div class="popup-title">Notice</div>
+    <p class="popup-desc"></p>
+    <button class="popup-close" onclick="closePopup()">Got It</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

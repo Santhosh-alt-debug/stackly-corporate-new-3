@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly — Innovating Your Digital World</title>
+  <meta name="description" content="Stackly is a team of creative designers, developers, and strategists passionate about crafting exceptional digital experiences." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="logo_clean.svg" />
+</head>
+<body>
+
+<!-- ── Splash Screen ── -->
+<div id="splash-screen">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg1)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg1)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg1)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg1)">STACKLY</text>
+</svg>
+  <p class="splash-text">Initializing Stackly...</p>
+  <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+</div>
+
+<!-- ── Navbar ── -->
+<nav id="navbar">
+  <a class="nav-logo" data-logo-click href="index.html" aria-label="Stackly Home">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg2)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg2)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg2)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg2)">STACKLY</text>
+</svg>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-cta">
+    <a href="login.html" class="btn-nav-login">Login</a>
+    <a href="signup.html" class="btn-nav-signup">Sign Up</a>
+  </div>
+
+  <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="javascript:history.back()" class="mobile-back-btn">&#8592; Back</a>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-menu-cta">
+    <a href="login.html" class="btn-nav-login" style="text-align:center;flex:1">Login</a>
+    <a href="signup.html" class="btn-nav-signup" style="text-align:center;flex:1">Sign Up</a>
+  </div>
+</div>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge fade-up">
+        <span class="hero-badge-dot"></span>
+        Innovating the Digital Frontier
+      </div>
+      <h1 class="hero-title fade-up fade-up-d1">
+        Building Innovative<br />
+        <span class="line-accent">Digital Solutions</span><br />
+        <span class="line-gold">That Matter</span>
+      </h1>
+      <p class="hero-desc fade-up fade-up-d2">
+        At Stackly, we are a team of passionate designers, developers, and strategists committed to simplifying your digital world. With years of expertise, we craft solutions that transform ideas into impactful experiences.
+      </p>
+      <div class="hero-btns fade-up fade-up-d3">
+        <a href="services.html" class="btn-primary">Explore Services ›</a>
+        <a href="about.html" class="btn-secondary">Our Story</a>
+      </div>
+      <div class="hero-stats fade-up fade-up-d4">
+        <div class="stat-item">
+          <div class="stat-num" data-count="150" data-suffix="+">0</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="98" data-suffix="%">0</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="8" data-suffix="+">0</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-up fade-up-d2">
+      <div class="hero-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&q=80&fm=webp"
+          alt="Stackly Innovation Hub"
+          loading="eager"
+        />
+        <div class="hero-float-card card-top">
+          <div class="float-label">Active Projects</div>
+          <div class="float-value">48</div>
+        </div>
+        <div class="hero-float-card card-bottom">
+          <div class="float-label">Uptime</div>
+          <div class="float-value">99.9%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img fade-up">
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80&fm=webp"
+          alt="Stackly Team Collaboration"
+          loading="lazy"
+        />
+      </div>
+      <div class="about-content">
+        <span class="section-label fade-up">Who We Are</span>
+        <h2 class="section-title fade-up fade-up-d1">Driven by <span>Creativity</span> &amp; Technology</h2>
+        <div class="divider fade-up fade-up-d1"></div>
+        <p class="section-sub fade-up fade-up-d2">
+          At Stackly, we believe in building innovative solutions that simplify your digital world. We are a team of creative designers, developers, and strategists who are passionate about crafting digital experiences. With years of experience under our belt, we bring a combination of technical expertise and creativity to every project.
+        </p>
+        <div class="value-grid fade-up fade-up-d3">
+          <div class="value-card">
+            <div class="value-icon">🚀</div>
+            <div class="value-title">Innovation First</div>
+            <div class="value-desc">We push boundaries with every project, leveraging the latest technologies and design trends.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <div class="value-title">Client-Centric</div>
+            <div class="value-desc">Your success is our success. We collaborate closely to understand and exceed your expectations.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">⚡</div>
+            <div class="value-title">Agile Delivery</div>
+            <div class="value-desc">Fast, iterative delivery with continuous feedback ensures your vision becomes reality on time.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🛡️</div>
+            <div class="value-title">Reliable &amp; Secure</div>
+            <div class="value-desc">Enterprise-grade security and reliability baked into every solution we build.</div>
+          </div>
+        </div>
+        <a href="about.html" class="btn-secondary mt-3" style="display:inline-flex">Learn More About Us ›</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services" class="section-pad">
+  <div class="container">
+    <div class="center fade-up">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Our <span>Core Services</span></h2>
+      <div class="divider" style="margin:20px auto 14px"></div>
+      <p class="section-sub" style="margin:0 auto">
+        From strategy to execution, we offer a comprehensive suite of digital services tailored to accelerate your business growth.
+      </p>
+    </div>
+    <div class="services-grid">
+      <a href="services.html" class="service-card fade-up fade-up-d1">
+        <img
+          class="service-img"
+          src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=75&fm=webp"
+          alt="Web Development"
+          loading="lazy"
+        />
+        <div class="service-body">
+          <div class="service-icon">💻</div>
+          <div class="service-title">Web Development</div>
+          <p class="service-desc">High-performance, responsive websites and web applications built with cutting-edge technologies and clean code architecture.</p>
+          <span class="service-link">Discover More →</span>
+        </div>
+      </a>
+      <a href="services.html" class="service-card fade-up fade-up-d2">
+        <img
+          class="service-img"
+          src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=75&fm=webp"
+          alt="UI/UX Design"
+          loading="lazy"
+        />
+        <div class="service-body">
+          <div class="service-icon">🎨</div>
+          <div class="service-title">UI / UX Design</div>
+          <p class="service-desc">User-centered design that merges aesthetics with function, creating interfaces people love to interact with every day.</p>
+          <span class="service-link">Discover More →</span>
+        </div>
+      </a>
+      <a href="services.html" class="service-card fade-up fade-up-d3">
+        <img
+          class="service-img"
+          src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=75&fm=webp"
+          alt="Digital Strategy"
+          loading="lazy"
+        />
+        <div class="service-body">
+          <div class="service-icon">📊</div>
+          <div class="service-title">Digital Strategy</div>
+          <p class="service-desc">Data-driven digital strategies that align technology investments with your business goals for measurable, lasting growth.</p>
+          <span class="service-link">Discover More →</span>
+        </div>
+      </a>
+    </div>
+    <div class="center mt-3 fade-up">
+      <a href="services.html" class="btn-primary">View All Services ›</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── PORTFOLIO ── -->
+<section id="portfolio" class="section-pad">
+  <div class="container">
+    <div class="center fade-up">
+      <span class="section-label">Our Work</span>
+      <h2 class="section-title">Featured <span>Portfolio</span></h2>
+      <div class="divider" style="margin:20px auto 0"></div>
+    </div>
+    <div class="portfolio-grid">
+      <a href="portfolio.html" class="portfolio-card fade-up fade-up-d1">
+        <img
+          src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=700&q=75&fm=webp"
+          alt="HealthTech Platform"
+          loading="lazy"
+        />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Healthcare · 2024</span>
+          <div class="portfolio-name">MedCore Patient Portal</div>
+        </div>
+      </a>
+      <a href="portfolio.html" class="portfolio-card fade-up fade-up-d2">
+        <img
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=75&fm=webp"
+          alt="Analytics Dashboard"
+          loading="lazy"
+        />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">FinTech · 2024</span>
+          <div class="portfolio-name">NexaBank Analytics Suite</div>
+        </div>
+      </a>
+      <a href="portfolio.html" class="portfolio-card fade-up fade-up-d1">
+        <img
+          src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=700&q=75&fm=webp"
+          alt="E-commerce Platform"
+          loading="lazy"
+        />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">E-Commerce · 2023</span>
+          <div class="portfolio-name">LuxCart Shopping Experience</div>
+        </div>
+      </a>
+      <a href="portfolio.html" class="portfolio-card fade-up fade-up-d2">
+        <img
+          src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=700&q=75&fm=webp"
+          alt="Corporate Website"
+          loading="lazy"
+        />
+        <div class="portfolio-overlay">
+          <span class="portfolio-tag">Corporate · 2023</span>
+          <div class="portfolio-name">Vertex Global Solutions</div>
+        </div>
+      </a>
+    </div>
+    <div class="center mt-3 fade-up">
+      <a href="portfolio.html" class="btn-secondary">View Full Portfolio ›</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── TEAM ── -->
+<section id="team" class="section-pad">
+  <div class="container">
+    <div class="center fade-up">
+      <span class="section-label">The People</span>
+      <h2 class="section-title">Meet Our <span>Expert Team</span></h2>
+      <div class="divider" style="margin:20px auto 14px"></div>
+      <p class="section-sub" style="margin:0 auto">Talented professionals united by a passion for innovation and excellence.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card fade-up fade-up-d1">
+        <img class="team-img"
+          src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=75&fm=webp"
+          alt="Arjun Sharma — CEO"
+          loading="lazy"
+        />
+        <div class="team-body">
+          <div class="team-name">Arjun Sharma</div>
+          <div class="team-role">Chief Executive Officer</div>
+          <div class="team-social">
+            <a href="404.html" title="LinkedIn">in</a>
+            <a href="404.html" title="Twitter">𝕏</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card fade-up fade-up-d2">
+        <img class="team-img"
+          src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=75&fm=webp"
+          alt="Priya Nair — CTO"
+          loading="lazy"
+        />
+        <div class="team-body">
+          <div class="team-name">Priya Nair</div>
+          <div class="team-role">Chief Technology Officer</div>
+          <div class="team-social">
+            <a href="404.html" title="LinkedIn">in</a>
+            <a href="404.html" title="GitHub">⌥</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card fade-up fade-up-d3">
+        <img class="team-img"
+          src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=75&fm=webp"
+          alt="Kiran Patel — Lead Designer"
+          loading="lazy"
+        />
+        <div class="team-body">
+          <div class="team-name">Kiran Patel</div>
+          <div class="team-role">Lead UI/UX Designer</div>
+          <div class="team-social">
+            <a href="404.html" title="LinkedIn">in</a>
+            <a href="404.html" title="Dribbble">🏀</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card fade-up fade-up-d4">
+        <img class="team-img"
+          src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=75&fm=webp"
+          alt="Divya Raj — Strategy Lead"
+          loading="lazy"
+        />
+        <div class="team-body">
+          <div class="team-name">Divya Raj</div>
+          <div class="team-role">Digital Strategy Lead</div>
+          <div class="team-social">
+            <a href="404.html" title="LinkedIn">in</a>
+            <a href="404.html" title="Twitter">𝕏</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="center mt-3 fade-up">
+      <a href="team.html" class="btn-secondary">Meet the Full Team ›</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact" class="section-pad">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Let's Build <span>Something Great</span></h2>
+        <div class="divider"></div>
+        <p class="section-sub mb-0" style="margin-bottom:36px">
+          Ready to transform your digital presence? Our team is here to help. Reach out and let's discuss your next project.
+        </p>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Address</div>
+            <div class="contact-detail-val">Chinna Thirupathi, Salem,<br />Tamil Nadu, India</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-val">hello@stackly.in</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Phone</div>
+            <div class="contact-detail-val">+91 98765 43210</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-detail-label">Working Hours</div>
+            <div class="contact-detail-val">Monday – Saturday, 9:00 AM – 6:00 PM IST</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap fade-up fade-up-d2">
+        <div class="contact-form">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" class="form-control" type="text"
+                  placeholder="Enter your name" data-alpha-only required />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input id="contact-email" class="form-control" type="email"
+                  placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" class="form-control" type="text"
+                placeholder="How can we help?" />
+            </div>
+            <div class="form-group">
+              <label for="contact-msg">Your Message</label>
+              <textarea id="contact-msg" class="form-control"
+                placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full" style="justify-content:center">
+              Send Message ›
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo" data-logo-click>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg3)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg3)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg3)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg3)">STACKLY</text>
+</svg>
+        </div>
+        <p class="footer-tagline">
+          We believe in building innovative solutions that simplify your digital world. Creative minds. Technical expertise. Real results.
+        </p>
+        <div class="footer-address">
+          <span class="footer-address-icon">📍</span>
+          <span>Chinna Thirupathi, Salem,<br />Tamil Nadu, India</span>
+        </div>
+        <div class="footer-socials">
+          <a href="404.html" class="footer-social-btn" title="Facebook" aria-label="Facebook">f</a>
+          <a href="404.html" class="footer-social-btn" title="Twitter / X" aria-label="Twitter">𝕏</a>
+          <a href="404.html" class="footer-social-btn" title="LinkedIn" aria-label="LinkedIn">in</a>
+          <a href="404.html" class="footer-social-btn" title="Instagram" aria-label="Instagram">▣</a>
+          <a href="404.html" class="footer-social-btn" title="YouTube" aria-label="YouTube">▶</a>
+          <a href="404.html" class="footer-social-btn" title="GitHub" aria-label="GitHub">⌥</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">UI / UX Design</a></li>
+          <li><a href="services.html">Digital Strategy</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Cloud Solutions</a></li>
+          <li><a href="services.html">SEO &amp; Marketing</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="team.html">Careers</a></li>
+          <li><a href="404.html">Blog</a></li>
+          <li><a href="404.html">Press</a></li>
+          <li><a href="404.html">Partners</a></li>
+          <li><a href="contact.html">Support</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-newsletter">
+        <div class="footer-col-title">Stay Updated</div>
+        <p>Subscribe to our newsletter for the latest insights, case studies, and industry updates.</p>
+        <form class="newsletter-form" novalidate>
+          <div class="newsletter-row">
+            <input type="email" class="newsletter-input" placeholder="Your email address" />
+            <button type="submit" class="btn-newsletter">Subscribe</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 <span>Stackly</span>. All rights reserved. Built with passion in Salem, Tamil Nadu.</p>
+      <div class="footer-legal">
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Terms of Service</a>
+        <a href="404.html">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── Popup Overlay ── -->
+<div class="popup-overlay" id="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">⚠️</div>
+    <div class="popup-title">Notice</div>
+    <p class="popup-desc">This is a notice message.</p>
+    <button class="popup-close" onclick="closePopup()">Got It</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — Stackly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="logo_clean.svg" />
+</head>
+<body>
+
+<div class="dashboard-page">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo" data-logo-click>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 70" height="42" width="auto" style="display:block">
+  <defs>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd8ff"/>
+      <stop offset="55%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+    <linearGradient id="tg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="45%" stop-color="#1e88e5"/>
+      <stop offset="100%" stop-color="#0d47a1"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 12 C10 12,22 6,32 13 C42 20,40 30,32 35 C24 40,10 38,6 30 C2 22,6 14,14 10 Z" fill="url(#sg1)"/>
+  <path d="M7 30 C4 34,4 40,8 45 C12 50,18 50,22 46 C26 42,26 36,22 32 C18 28,10 30,7 30 Z" fill="url(#sg1)" opacity="0.85"/>
+  <path d="M8 45 C5 51,9 60,18 64 C27 68,38 66,44 58 C50 50,48 40,40 36 C32 32,14 38,8 45 Z" fill="url(#sg1)" opacity="0.9"/>
+  <path d="M12 12 C18 8,28 10,32 16 C28 10,18 8,12 12 Z" fill="#b3e5fc" opacity="0.7"/>
+  <path d="M10 48 C8 54,12 62,20 64 C13 62,9 56,10 48 Z" fill="#b3e5fc" opacity="0.6"/>
+  <text x="62" y="52" font-family="Arial Black,Arial Bold,Arial,sans-serif" font-size="44" font-weight="900" letter-spacing="1" fill="url(#tg1)">STACKLY</text>
+</svg>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="sidebar-section-label">Main</div>
+      <a class="sidebar-link active" href="#">
+        <span class="s-icon">🏠</span> Overview
+      </a>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">👥</span> User Management
+      </a>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">📁</span> All Projects
+      </a>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">📊</span> Analytics
+      </a>
+
+      <div class="sidebar-section-label">Operations</div>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">💰</span> Finance
+      </a>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">📣</span> Announcements
+      </a>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">🔒</span> Permissions
+      </a>
+
+      <div class="sidebar-section-label">System</div>
+      <a class="sidebar-link" href="404.html">
+        <span class="s-icon">⚙️</span> Settings
+      </a>
+      <a class="sidebar-link" href="#" data-logout>
+        <span class="s-icon">🚪</span> Logout
+      </a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="dash-avatar">A</div>
+        <div>
+          <div class="sidebar-username" id="dash-username">Admin</div>
+          <div class="sidebar-role-badge">Administrator</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="dash-main">
+    <div class="dash-topbar">
+      <div class="dash-page-title">Admin Dashboard</div>
+      <div class="dash-topbar-right">
+        <span style="font-size:0.8rem;color:var(--text-muted)">🛡️ Admin Control Panel</span>
+        <a href="dashboard-select.html" class="btn-nav-login" style="font-size:0.62rem;padding:7px 14px">Switch Role</a>
+      </div>
+    </div>
+
+    <div class="dash-content">
+      <div class="dash-welcome">Welcome, <span id="dash-welcome-name">Admin</span> 🛡️</div>
+      <p class="dash-sub">Here's the full operational overview of Stackly's platform and team activity.</p>
+
+      <!-- Stats -->
+      <div class="dash-stats-grid">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon">👥</div>
+          <div>
+            <div class="dash-stat-num">148</div>
+            <div class="dash-stat-label">Total Users</div>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon">📁</div>
+          <div>
+            <div class="dash-stat-num">34</div>
+            <div class="dash-stat-label">Active Projects</div>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon">💰</div>
+          <div>
+            <div class="dash-stat-num">₹8.4L</div>
+            <div class="dash-stat-label">Monthly Revenue</div>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon">⚡</div>
+          <div>
+            <div class="dash-stat-num">99.8%</div>
+            <div class="dash-stat-label">Uptime</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panels -->
+      <div class="dash-grid-2">
+        <div class="dash-panel">
+          <div class="dash-panel-title">
+            Recent Activity
+            <a href="404.html" style="font-size:0.7rem;color:var(--cyan);text-decoration:none;font-family:var(--font-text)">View Logs</a>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div style="padding:14px;background:var(--navy-mid);border-radius:8px;border:1px solid var(--border)">
+              <div style="font-family:var(--font-display);font-size:0.75rem;color:var(--text-primary);margin-bottom:4px">New User Registered — Arjun R.</div>
+              <div style="font-size:0.78rem;color:var(--text-muted)">Role: <span style="color:#22c55e">Employee</span> · 2 hours ago</div>
+            </div>
+            <div style="padding:14px;background:var(--navy-mid);border-radius:8px;border:1px solid var(--border)">
+              <div style="font-family:var(--font-display);font-size:0.75rem;color:var(--text-primary);margin-bottom:4px">Project "Stackly v3.0" Created</div>
+              <div style="font-size:0.78rem;color:var(--text-muted)">Lead: <span style="color:var(--gold)">Santhosh K.</span> · 5 hours ago</div>
+            </div>
+            <div style="padding:14px;background:var(--navy-mid);border-radius:8px;border:1px solid var(--border)">
+              <div style="font-family:var(--font-display);font-size:0.75rem;color:var(--text-primary);margin-bottom:4px">Invoice #1042 Approved</div>
+              <div style="font-size:0.78rem;color:var(--text-muted)">Amount: <span style="color:#22c55e">₹1,20,000</span> · Yesterday</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-panel">
+          <div class="dash-panel-title">
+            Pending Approvals
+            <a href="404.html" style="font-size:0.7rem;color:var(--cyan);text-decoration:none;font-family:var(--font-text)">Manage All</a>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div style="display:flex;gap:14px;align-items:flex-start">
+              <div style="width:42px;height:42px;background:rgba(0,212,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">📝</div>
+              <div>
+                <div style="font-size:0.85rem;font-weight:600;color:var(--text-primary)">Leave Request — Priya S.</div>
+                <div style="font-size:0.75rem;color:var(--text-muted)">3 days · Jun 20 – Jun 22</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:14px;align-items:flex-start">
+              <div style="width:42px;height:42px;background:rgba(0,212,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">💸</div>
+              <div>
+                <div style="font-size:0.85rem;font-weight:600;color:var(--text-primary)">Budget Request — Dev Team</div>
+                <div style="font-size:0.75rem;color:var(--text-muted)">₹45,000 · Q3 Tools</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:14px;align-items:flex-start">
+              <div style="width:42px;height:42px;background:rgba(0,212,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0">🔐</div>
+              <div>
+                <div style="font-size:0.85rem;font-weight:600;color:var(--text-primary)">Access Permissions — Karan M.</div>
+                <div style="font-size:0.75rem;color:var(--text-muted)">Admin access requested</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<div class="popup-overlay" id="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-icon">⚠️</div>
+    <div class="popup-title">Notice</div>
+    <p class="popup-desc"></p>
+    <button class="popup-close" onclick="closePopup()">Got It</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+<script>
+  const user = JSON.parse(sessionStorage.getItem('stackly_user') || '{}');
+  if (user.name) {
+    const el = document.getElementById('dash-welcome-name');
+    const av = document.getElementById('dash-avatar');
+    const un = document.getElementById('dash-username');
+    if (el) el.textContent = user.name.charAt(0).toUpperCase() + user.name.slice(1);
+    if (av) av.textContent = user.name.charAt(0).toUpperCase();
+    if (un) un.textContent = user.name.charAt(0).toUpperCase() + user.name.slice(1);
+  }
+</script>
+</body>
+</html>
